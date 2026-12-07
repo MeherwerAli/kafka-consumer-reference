@@ -18,13 +18,13 @@
     ".env.example"
   ],
   "scripts": {
-    "build": "node init && tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json",
     "check": "tsc -p tsconfig.json --noEmit",
     "test": "node --import tsx --test tests/*.test.ts",
     "verify": "npm run check && npm test && npm run build",
     "prepack": "npm run build",
-    "start": "node init && node lib/main.js",
-    "dev": "node init && tsx src/main.ts"
+    "start": "node lib/main.js",
+    "dev": "tsx src/main.ts"
   },
   "keywords": [
     "kafka",
